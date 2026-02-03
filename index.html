@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yogan Site - Passion</title>
+    <link rel="stylesheet" href="style.css" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Workbench&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://use.typekit.net/kwb0eah.css">
+    <script src="script.js"></script>
+    <link rel="icon" type="image/png" href="/img/icone-fav.svg"/>
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Yogan</div>
+        <ul class="nav-links" role="list">
+            <li role="listitem"><a href="#Accueil">Accueil</a></li>
+            <li role="listitem"><a href="#Passion">Passion</a></li>
+            <li role="listitem"><a href="#jeuxFavoris">Jeux favoris</a></li>
+            <li role="listitem"><a href="#Proposition">Proposition</a></li>
+        </ul>
+    </nav>
+
+    <ul class="container" id="Accueil" role="list">
+        <li role="listitem">
+
+            <img src="img/dragon.jpg" alt="Image de fond de dragon">
+            <div class="content">
+                <span><a href="#Passion">Passion</a></span>
+            </div>
+        </li>
+
+        <li role="listitem">
+            <img src="img/minecraft.jpg" alt="Image de fond du jeu minecraft">
+            <div class="content"><span><a href="#jeuxFavoris">Jeux favoris</a></span></div>
+            </div>
+        </li>
+
+        <li role="listitem">
+            <img src="img/zombie.jpg" alt="Image de fond de zombie">
+            <div class="content"><span><a href="#Proposition">Proposition</a></span>
+            </div>
+        </li>
+
+
+    </ul>
+
+
+
+    
+    <div class="blocA" id="Passion">
+        <div class="textea">
+            <h2>Ma passion</h2>
+            <p>Les jeux vidéo sont une de mes passions, en effet depuis que je suis enfant ils m'ont permis de m'inspirer et de découvrir différents univers. Ils me suivent encore jusqu'à aujourd'hui et ont bâti en quelque sorte la personne que je suis aujourd'hui car, comme je l'ai dit, ils sont une grande source d'inspiration artistiquement parlant mais aussi mentalement parlant. Ils permettent aussi de créer des liens, comme par exemple sur les jeux en ligne multijoueur ou bien encore le fait de partager un moment convivial en jouant avec ses amis ou sa famille. Le jeu Dark Souls m'a d'ailleurs inspiré à créer un jeu vidéo, que je n'ai pas poursuivi en raison de lacunes en programmation.</p>
+            </div>
+    </div>
+
+     <div class="blocB" id="jeuxFavoris">
+
+  <div class="texteB">
+    <h2>Jeux Favoris</h2>
+  </div>
+
+  <div class="wrapperB">
+
+    <div onclick="openPopup()" class="contentB">
+      <div class="card-img">
+        <img src="img/princeofpersia.webp" alt="Image cliquable d'un paysage représentant le jeu prince of persia">
+      </div>
+      <span class="legend">Prince of Persia</span>
+    </div>
+
+    <div onclick="openBo2()" class="contentB">
+      <div class="card-img">
+        <img src="img/bo2.webp" aalt="Image cliquable d'un soldat représentant le jeu Call of Duty Black Ops 2">
+      </div>
+      <span class="legend">Call of Duty Black Ops 2</span>
+    </div>
+
+    <div onclick="openElden()" class="contentB">
+      <div class="card-img">
+        <img src="img/elden.webp" alt="Image cliquable d'un chevalier sur son cheval représentant le jeu Elden ring">
+      </div>
+      <span class="legend">Elden Ring</span>
+    </div>
+
+    <div onclick="opendarkS()" class="contentB">
+      <div class="card-img">
+        <img src="img/souls.webp" alt="Image cliquable d'un chevalier représentant le jeu Dark Souls">
+      </div>
+      <span class="legend">Dark Souls</span>
+    </div>
+
+  </div> 
+
+
+  <div class="overlay-popup overlay-pop">
+    <div class="content-popup">
+      <img src="img/princeofpersia.webp" alt="Image d'un paysage représentant le jeu prince of persia">
+      <div>
+        <h3>Prince of Persia</h3>
+        <p>Un jeu d’action-aventure mythique où le Prince utilise son agilité pour combattre, explorer des palais, et manipuler le temps pour sauver le royaume. J'ai eu l'occasion de jouer à ce jeu quand j'étais en primaire sur la PS2, c'était un de mes jeux favoris qui mélangeaient combat, parcours mais aussi exploration. Je me rappelle avoir bloqué sur un niveau qui était relativement simple et dont j'ai trouvé la solution en quelques secondes plusieurs années plus tard.</p>
+      </div>
+      <button class="close">✕</button>
+    </div>
+  </div>
+
+
+  <div class="overlay-popup overlay-bo2">
+    <div class="content-popup">
+      <img src="img/bo2.webp" alt="Image d'un soldat représentant le jeu Call of Duty Black Ops 2">
+      <div>
+        <h3>Call of Duty Black Ops II</h3>
+        <p >FPS culte avec un multijoueur emblématique et une campagne futuriste pleine d’action. Il est composé d'un mode histoire, zombie et multijoueur. J'ai découvert se jeu en primaire et en cm1-cm2 je dirais, il n'étais pas conseiller pour les enfants de mon age mais il faut garder le secret sur cette partie. J'ai beaucoup joué au mode zombie même si au tout début j'étais effrayé d'y jouer, j'ai au final vraiment accroché avec se mode de jeu du au différentes map dont la map "Origins" qui est ma map coup de coeur, mais aussi à l'univers qu'il l'entourait. Je trouve d'ailleurs que les nouveaux mode zombie des Call of Duty Black Ops sont dastriquement moins bien que les anciens.</p>
+      </div>
+      <button class="close">✕</button>
+    </div>
+  </div>
+
+  <div class="overlay-popup overlay-eldenring">
+    <div class="content-popup">
+      <img src="img/elden.webp" alt="Image d'un chevalier sur son cheval représentant le jeu Elden ring">
+      <div>
+        <h3>Elden Ring</h3>
+        <p>RPG d’action mythique dans un monde ouvert, rempli de défis, de boss légendaires et d’exploration libre. J'ai découvert Elden Ring au lycée, peu de temps après sa sortie. C'est un des jeux que j'ai énormément adorés, que ça soit pour la difficulté de celui-ci, le renouveau qu'il apportait au niveau des déplacements qui étaient moins bien réalisés dans les Dark Souls, mais aussi pour le lore du jeu que je trouvais exceptionnel. Ils ont aussi sorti un DLC avec un des boss les plus durs des jeux souls-like. L'univers m'a fortement inspiré, les boss aussi que je trouve géniaux et la qualité et les détails des différents environnements sont époustouflants. </p>
+      </div>
+      <button class="close">✕</button>
+    </div>
+  </div>
+
+  <div class="overlay-popup overlay-ds">
+    <div class="content-popup">
+      <img src="img/souls.webp" alt="Image d'un chevalier représentant le jeu Dark Souls">
+      <div>
+        <h3>Dark Souls</h3>
+        <p>RPG d’action culte, connu pour sa difficulté légendaire et ses combats stratégiques intenses. C'est un de mes premiers Dark Souls, j'ai adoré y jouer parce qu'il y avait une énorme difficulté étant donné que c'était un de mes premiers souls-like. Plus j'avançais et plus je découvrais des choses, ça m'a permis par la suite de mieux comprendre les mécanismes de ce genre de jeu et ainsi de m'améliorer. Encore une fois, l'ambiance générale du jeu m'a beaucoup plus, que ce soit le décor ou encore les boss que j'ai fortement appréciés.</p>
+      </div>
+      <button class="close">✕</button>
+    </div>
+  </div>
+
+</div> 
+
+    
+
+
+<div class="formPlacement" id="Proposition">
+
+  <div class="popup-form overlay-succes">
+    <div class="content-popup-form">
+      <p>✅ Message envoyé avec succès !</p>
+      <button class="close">✕</button>
+    </div>
+  </div>
+
+  <div class="popup-form overlay-error">
+    <div class="content-popup-form">
+      <p>❌ Erreur, veuillez recommencer.</p>
+      <button class="close">✕</button>
+    </div>
+  </div>
+
+    <div class="glow-wrapper">
+        <div class="glow-effect"></div> 
+        <div class="border-effect"></div>
+        <div class="form-container">
+            <h2 class="title">Proposer une image</h2>
+            <form action="">
+                <div class="user-details">
+                    <div class="input-box">
+                      <label for="nom" class="details">Votre nom *</label>
+                      <input type="text" name="nom" id="nom" placeholder="Entrez votre nom" aria-describedby="nom-help" required aria-required="true">
+                      <span id="nom-help" class="help-form">Entrez votre nom (champ obligatoire)</span>
+                      <span id="nom-error" class="error-message"></span>
+                      </div>
+                    <div class="input-box">
+                        <label for="prenom" class="details">Votre prénom *</label>
+                        <input type="text" name="prenom" id="prenom" placeholder="Entrez votre prénom" aria-describedby="prenom-help" required aria-required="true">
+                        <span id="prenom-help" class="help-form">Entrez votre prénom (champ obligatoire)</span>
+                        <span id="prenom-error" class="error-message"></span>
+                    </div>
+                    <div class="input-box">
+                        <label for="email" class="details">Votre email * </label>
+                        <input type="email" name="email" id="email" placeholder="Ex: mail@exemple.com" aria-describedby="email-help" required aria-required="true">
+                        <span id="email-help" class="help-form">Entrez votre email (champ obligatoire) Exemple: mail@exemple.com</span>
+                        <span id="email-error" class="error-message"></span>
+                    </div>
+                    <div class="input-box">
+                        <label for="lien" class="details">Lien vers l'image * </label>
+                        <input type="url" name="lien" id="lien" placeholder="Ex: https://www.exemple.com"  aria-describedby="lien-help" required aria-required="true">
+                        <span id="lien-help" class="help-form">Entrez votre lien complet commençant par https:// (champ obligatoire)</span>
+                        <span id="lien-error" class="error-message"></span>
+                    </div>
+                    <div class="input-box full">
+                        <label for="commentaire" class="details">Commentaires (max. 300 caractères)</label>
+                        <textarea name="commentaires" id="commentaire" maxlength="300" rows="5" aria-describedby="commentaire-help"></textarea>
+                        <span id="commentaire-help" class="help-form">Entrez votre commentaire (maximum 300 caractères)</span>
+                    </div>
+                </div>
+                <div class="button">
+                    <input type="button" id="btnEnvoyer" value="Envoyer">
+                    
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<footer>
+  <section class="mentions-legales">
+    <h3>Mentions légales</h3>
+
+    <div class="mentions-grid">
+      <!-- Partie gauche -->
+      <div class="mentions-left">
+        <h4>Éditeur du site</h4><ul role="list">
+        <li role="listitem"><p><strong>Identité :</strong> CHRÉTIEN Yogan</p></li>
+        <li role="listitem"><p><strong>Adresse :</strong> 17 rue du docteur Sureau, 93160 Noisy-le-Grand</p></li>
+        <li role="listitem"><p><strong>Email :</strong> yogan.chpro@gmail.com</p></li>
+        </ul>
+      </div>
+
+      <!-- Partie droite -->
+      <div class="mentions-right">
+        <h4>Propriété intellectuelle</h4>
+        <p>Les textes présents sur ce site sont la propriété de l’auteur sauf mention contraire. Toute reproduction, intégrale ou partielle, des contenus de ce site est strictement interdite sans autorisation préalable de l’auteur.</p>
+
+        <h4>Crédits images</h4>
+        <ul role="list">
+          <li role="listitem"><strong>Barre de navigation</strong> – Image crée par Yogan CHRÉTIEN, la photographies utilisées sur le site sont des créations personnelles. Toute reproduction, représentation, modification ou adaptation, totale ou partielle, est interdite sans autorisation préalable. </li>
+          <li role="listitem"><strong>Accueil</strong> – <a href="https://www.pexels.com/fr-fr/photo/dragon-horntail-hongrois-a-universal-studios-3359734/"  target="_blank" aria-label="Site de pexels, ouverture dans un nouvel onglet">dragon.jpg</a> - Dragon Horntail Hongrois à Universal Studios (Craig Adderley) - Licence Pexels – images libres de droits</li>
+          <li role="listitem"><strong>Accueil</strong> – <a href="https://pixabay.com/photos/minecraft-video-game-blog-blogging-6544777/" target="_blank" aria-label="Site de pixabay, ouverture dans un nouvel onglet">minecraft.jpg</a> - Minecraft, Video game, Blog image (stdandjpm2218) Images libres de droits – Pixabay - </li>
+          <li role="listitem"><strong>Accueil</strong> – <a href="https://pixabay.com/photos/zombie-zombie-apocalypse-apocalypse-7457573/" target="_blank" aria-label="Site de pixabay, ouverture dans un nouvel onglet">zombie.jpg</a> - Zombie, Zombie apocalypse, Apocalypse image - (Eynoxart) - Images libres de droits – Pixabay</li>
+          <li role="listitem"><strong>Jeux favoris</strong> – <a href="https://www.pexels.com/fr-fr/photo/ruines-de-la-bibliotheque-d-ephese-au-crepuscule-avec-architecture-illuminee-33359120/" target="_blank" aria-label="Site de pexels, ouverture dans un nouvel onglet">princeofpersia.webp</a> - Ruines De La Bibliothèque D'éphèse Au Crépuscule Avec Architecture Illuminée (Melih Akkus) - Licence Pexels – images libres de droits</li>
+          <li role="listitem"><strong>Jeux favoris</strong> – <a href="https://pixabay.com/photos/war-soldier-military-explosion-7563452/" target="_blank" aria-label="Site de pixabay, ouverture dans un nouvel onglet">bo2.webp</a> - War, Soldier, Military image (mygraphx), Images libres de droits – Pixabay</li>
+          <li role="listitem"><strong>Jeux favoris</strong> – <a href="https://pixabay.com/photos/knight-warrior-artillery-horse-2565957/" target="_blank" aria-label="Site de pixabay, ouverture dans un nouvel onglet">elden.webp </a> - Knight, Nature, Warrior (ha11ok), Images libres de droits – Pixabay</li>
+          <li role="listitem"><strong>Jeux favoris</strong> – <a href="https://pixabay.com/photos/knight-historical-medieval-armor-9765068/" target="_blank" aria-label="Site de pixabay, ouverture dans un nouvel onglet">souls.webp</a> - Knight, Historical, Medieval image (Raman_Spirydonau), Images libres de droits – Pixabay</li>
+        </ul>
+        <h4>Collecte de données</h4>
+        <ul role="list">
+          <li role="listitem"><p>Le formulaire de contribution collecte votre nom, email et les informations de votre contribution. Ces données sont utilisées uniquement dans le cadre pédagogique de ce projet et ne sont pas transmises à des tiers.</p></li>
+          </ul>
+
+        <p class="mentions-texte">Conformément au RGPD, vous pouvez demander l'accès, la rectification ou la suppression de vos données en contactant l'éditeur.</p>
+
+        <h4>Hébergement</h4><ul role="list">
+        <li role="listitem"><p><strong>Raison sociale :</strong> O2switch</p></li>
+        <li role="listitem"><p><strong>Forme juridique :</strong> SAS (Société par Actions Simplifiée)</p></li>
+        <li role="listitem"><p><strong>Numéro RCS :</strong> 510 909 807 R.C.S. Clermont-Ferrand</p></li>
+        <li role="listitem"><p><strong>Adresse du siège social :</strong> Chemin des Pardiaux, 63000 Clermont-Ferrand, France</p></li>
+        <li role="listitem"><p><strong>Téléphone :</strong> 04 44 44 60 40</p></li>
+        <li role="listitem"><p><strong>Email :</strong> support@o2switch.fr</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</footer>
+
+</body>
+
+</html> 
+
